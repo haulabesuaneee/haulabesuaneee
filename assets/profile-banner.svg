@@ -1,43 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="365" viewBox="0 0 1200 365" role="img" aria-labelledby="title desc">
-  <title id="title">Trần Thị Hậu — Robotics and AI</title>
-  <desc id="desc">Pastel lavender, blush, and mint banner with a top-view hexapod illustration.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title description">
+  <title id="title">Trần Thị Hậu | Robotics &amp; AI</title>
+  <desc id="description">A pastel portfolio banner featuring a mint robotic arm and a lavender neural network.</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#ede7ff"/>
-      <stop offset=".55" stop-color="#fff0f5"/>
-      <stop offset="1" stop-color="#dcf5ec"/>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#faf8ff"/>
+      <stop offset="1" stop-color="#f3ecfc"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2fffb"/>
+      <stop offset=".48" stop-color="#b6eadc"/>
+      <stop offset="1" stop-color="#69bca8"/>
     </linearGradient>
     <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.4" fill="#765c9b" opacity=".26"/>
+      <path d="M22 0H0V22" fill="none" stroke="#49987e" stroke-opacity=".15"/>
     </pattern>
-    <g id="legs">
-      <path d="M-42-39-91-68-132-57-158-85 M-45 0-101 0-135 20-168 12 M-42 39-91 68-132 57-158 85" fill="none" stroke="#725799" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <g fill="#f8edff" stroke="#725799" stroke-width="3">
-        <circle cx="-91" cy="-68" r="7"/><circle cx="-132" cy="-57" r="6"/><circle cx="-158" cy="-85" r="5"/>
-        <circle cx="-101" cy="0" r="7"/><circle cx="-135" cy="20" r="6"/><circle cx="-168" cy="12" r="5"/>
-        <circle cx="-91" cy="68" r="7"/><circle cx="-132" cy="57" r="6"/><circle cx="-158" cy="85" r="5"/>
-      </g>
-    </g>
   </defs>
-  <rect x="1" y="1" width="1198" height="363" rx="30" fill="url(#background)" stroke="#d9cbe9" stroke-width="2"/>
-  <rect x="742" y="39" width="399" height="286" rx="22" fill="#fff" fill-opacity=".42" stroke="#cdbce3"/>
-  <rect x="743" y="40" width="397" height="284" rx="22" fill="url(#grid)"/>
-  <g transform="translate(941 182)">
-    <circle r="117" fill="none" stroke="#ad96ce" stroke-width="1.5" stroke-dasharray="5 7"/>
-    <circle r="94" fill="none" stroke="#d4c5e8" stroke-width="1.5"/>
-    <use href="#legs" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#legs"/>
-    <use href="#legs" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#legs" transform="scale(-1 1)"/>
-    <path d="M0-70 47-43 47 43 0 70-47 43-47-43Z" fill="#e6dafb" stroke="#725799" stroke-width="4"/>
-    <path d="M0-49 30-31 30 31 0 49-30 31-30-31Z" fill="#e0f6ee" stroke="#967eb4" stroke-width="2"/>
-    <path d="M-12 8V-8H12V8Z M-18-4h6 M12-4h6 M-18 4h6 M12 4h6" fill="none" stroke="#725799" stroke-width="2.5" stroke-linecap="round"/>
-  </g>
+  <rect x="1" y="1" width="1198" height="368" rx="27" fill="url(#paper)" stroke="#d8cbe9" stroke-width="2"/>
   <g font-family="DejaVu Sans, Arial, sans-serif">
-    <rect x="58" y="58" width="178" height="37" rx="18.5" fill="#dfd2f6"/>
-    <text x="147" y="83" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.3" fill="#51356f">ROBOTICS &amp; AI</text>
-    <text x="58" y="188" font-size="78" font-weight="700" letter-spacing="-2" fill="#30213d">Trần Thị Hậu</text>
-    <text x="62" y="239" font-size="28" fill="#543f63">Robotics, embedded systems &amp; computer vision</text>
-    <path d="M62 270h78" stroke="#9d79c5" stroke-width="4" stroke-linecap="round"/>
-    <text x="62" y="312" font-size="22" font-weight="700" letter-spacing="1.4" fill="#624878">UEH · IITI</text>
-    <text x="1118" y="306" text-anchor="end" font-size="14" font-weight="700" letter-spacing="1.7" fill="#654b83">HEXAPOD</text>
+    <text x="52" y="59" fill="#654f84" font-size="20" font-weight="700" letter-spacing="2.1">UEH · IITI</text>
+    <path d="M52 81h512" stroke="#dbcee9"/>
+    <text x="48" y="164" fill="#271e36" font-size="75" font-weight="700" letter-spacing="-2.2">Trần Thị Hậu</text>
+    <text x="50" y="237" fill="#694a97" font-size="63" font-weight="700" letter-spacing="-1.7">Robotics &amp; AI</text>
+    <path d="M52 285h512" stroke="#dbcee9"/>
+    <text x="52" y="325" fill="#483954" font-size="19">Robot control · Embedded systems · Computer vision</text>
+  </g>
+
+  <rect x="608" y="27" width="362" height="316" rx="21" fill="#e3f6ef" stroke="#c2e2d6"/>
+  <rect x="608" y="27" width="362" height="316" rx="21" fill="url(#grid)"/>
+  <rect x="984" y="27" width="189" height="316" rx="21" fill="#ece1fa" stroke="#dbcaef"/>
+
+  <g transform="translate(627 43)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 247h290 M46 216v31 M283 216v31 M270 32h35v35 M18 65V32h35" fill="none" stroke="#468976" stroke-opacity=".48" stroke-width="1.5"/>
+    <ellipse cx="106" cy="247" rx="65" ry="8" fill="#3b7e6b" opacity=".16"/>
+    <path d="M77 226v-20c0-13 11-24 24-24h11c13 0 24 11 24 24v20" fill="url(#metal)" stroke="#285c50" stroke-width="3"/>
+    <path d="M103 195l45-104" fill="none" stroke="#285c50" stroke-width="43"/>
+    <path d="M103 195l45-104" fill="none" stroke="url(#metal)" stroke-width="36"/>
+    <path d="M148 91l86 33" fill="none" stroke="#285c50" stroke-width="34"/>
+    <path d="M148 91l86 33" fill="none" stroke="url(#metal)" stroke-width="28"/>
+    <path d="M235 124l20 27" fill="none" stroke="#285c50" stroke-width="23"/>
+    <path d="M235 124l20 27" fill="none" stroke="#a7dacd" stroke-width="17"/>
+    <g fill="url(#metal)" stroke="#285c50" stroke-width="3">
+      <circle cx="103" cy="195" r="22"/><circle cx="148" cy="91" r="23"/><circle cx="234" cy="124" r="15"/>
+      <rect x="56" y="222" width="103" height="22" rx="8"/>
+    </g>
+    <g fill="#f5fffb" stroke="#508b7b" stroke-width="2">
+      <circle cx="103" cy="195" r="10"/><circle cx="148" cy="91" r="10"/><circle cx="234" cy="124" r="6"/>
+    </g>
+    <path d="M248 152h14 M250 154l-10 16 6 12 M260 154l10 16-6 12" fill="none" stroke="#285c50" stroke-width="5"/>
+    <path d="M229 186v-7h8m36 0h8v7m0 18v7h-8m-36 0h-8v-7" fill="none" stroke="#a36eaf" stroke-width="2"/>
+    <rect x="250" y="189" width="12" height="12" rx="3" fill="#efbfd8" stroke="#975e9e" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(1003 26)">
+    <g fill="none" stroke="#a17dc2" stroke-opacity=".46" stroke-width="1.6">
+      <path d="M18 98L75 73 M18 98L75 124 M18 98L75 176 M18 98L75 227 M18 150L75 73 M18 150L75 124 M18 150L75 176 M18 150L75 227 M18 202L75 73 M18 202L75 124 M18 202L75 176 M18 202L75 227 M75 73L132 116 M75 73L132 184 M75 124L132 116 M75 124L132 184 M75 176L132 116 M75 176L132 184 M75 227L132 116 M75 227L132 184"/>
+    </g>
+    <path d="M18 150l57-26 57 60" fill="none" stroke="#8053ae" stroke-width="3"/>
+    <g stroke="#8462aa" stroke-width="2">
+      <circle cx="18" cy="98" r="7" fill="#f9f2ff"/><circle cx="18" cy="150" r="7" fill="#f9f2ff"/><circle cx="18" cy="202" r="7" fill="#f9f2ff"/>
+      <circle cx="75" cy="73" r="7" fill="#d4b7ee"/><circle cx="75" cy="124" r="7" fill="#d4b7ee"/><circle cx="75" cy="176" r="7" fill="#d4b7ee"/><circle cx="75" cy="227" r="7" fill="#d4b7ee"/>
+      <circle cx="132" cy="116" r="7" fill="#f4cadd"/><circle cx="132" cy="184" r="7" fill="#f4cadd"/>
+    </g>
+  </g>
+  <g fill="#335f54" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing=".8" text-anchor="middle">
+    <text x="789" y="314">ROBOT CONTROL</text>
+    <text x="1078" y="314" fill="#67478b">NEURAL NETWORK</text>
   </g>
 </svg>
